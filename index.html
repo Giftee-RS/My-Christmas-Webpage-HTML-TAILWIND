@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Christmas Webpage</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5JG-tiN_O3vLdXXLQoKtf3MGFs9QR_Uv1DSvtuWSGg&s=10" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kenia&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    </head>
+<style>
+    
+
+    .snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    /* to prevent clicking on elements */
+    pointer-events: none; 
+    z-index: 50;
+}
+
+.snow {
+    position: absolute;
+    /* top: -30px; */
+    color: white;
+    font-size: 30px;
+    animation: snowfall 8s linear infinite;
+    
+}
+
+.snow1 { left: 10%; animation-delay: 0s; }
+.snow2 { left: 20%; animation-delay: 2s; }
+.snow3 { left: 35%; animation-delay: 4s; }
+.snow4 { left: 50%; animation-delay: 1s; }
+.snow5 { left: 65%; animation-delay: 3s; }
+.snow6 { left: 75%; animation-delay: 5s; }
+.snow7 { left: 85%; animation-delay: 2s; }
+.snow8 { left: 95%; animation-delay: 4s; }
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+</style>
+
+
+   
+<body style="background: linear-gradient(to right,gray,rgb(1, 63, 1),black);" class="bg-blue-900">
+
+ <div class="snow-container">
+
+    <span class="snow snow1">❄</span>
+    <span class="snow snow2">❄</span>
+    <span class="snow snow3">❄</span>
+    <span class="snow snow4">❄</span>
+    <span class="snow snow5">❄</span>
+    <span class="snow snow6">❄</span>
+    <span class="snow snow7">❄</span>
+    <span class="snow snow8">❄</span>
+
+</div>
+
+<div  style="background: linear-gradient(to left,rgb(179, 97, 97),rgb(4, 63, 4),white,rgb(5, 48, 12), rgb(129, 86, 86));" class="flex justify-between items-center   ">
+    
+    <img  class="w-16 md:w-20 rounded-full  "  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3etqZIsNM6xl7_lHTX4LNF8uxwIUvTK0NUvCiBknErA&s=10" alt="treelogo">
+
+ 
+ <nav   class="flex flex-wrap justify-center gap-4 md:gap-8  text-red-900 " style="font-family: TikTok Sans, sans-serif;"  >
+   
+    <a class="m-10 font-bold hover:text-purple-900" href="#Home">Home</a>
+    <a class="m-10 font-bold hover:text-purple-900" href="#Gifts">Gifts</a>
+    <a class="m-10 font-bold hover:text-purple-900" href="#Gingerbread">Gingerbread</a>
+    <a class="m-10 font-bold hover:text-purple-900" href="#Contact">PostYourWish</a>
+ </nav>
+ <a style="font-family: TikTok Sans, sans-serif;"  class=" bg-red-900 text-amber-400 p-3 font-semibold  rounded-4xl focus:outline-none focus:ring-2 focus:ring-white   " href="">Merry Christmas<i class="fa-sharp fa-regular fa-heart"></i></a>
+
+ 
+ </div>
+ <section id="Home">
+
+    <div data-aos="flip-left" class="relative w-full">
+
+        <!-- Background Image -->
+        <img
+            class="w-full h-[70vh] md:h-screen object-cover rounded-xl"
+            src="https://img.magnific.com/free-photo/christmas-composition-with-decorative-tree-gift-box_169016-26245.jpg?semt=ais_hybrid&w=740&q=80"
+            alt="Christmas">
+
+        <!-- Text Inside Image -->
+        <div data-aos="zoom-in-up" class="absolute  inset-0 flex flex-col justify-center items-center text-center p-5 bg-black/30 rounded-lg">
+
+            <h1 style="font-family: Kenia, sans-serif;"
+                class="text-3xl md:text-5xl font-bold text-white">
+                Merry Christmas & Happy New Year!
+            </h1>
+
+            <p class="mt-6 max-w-2xl text-base md:text-xl font-semibold text-white">
+                Celebrate the magic of Christmas with love, joy,
+                laughter and unforgettable memories. Let the festive
+                spirit fill your heart and home!
+            </p>
+
+        </div>
+
+
+
+
+</section>
+
+<section id="Gifts">
+    <h1 data-aos="zoom-out-up" style="font-family: Kenia, sans-serif;" class="ml-210 mt-60 mb-40 text-3xl md:text-4xl font-bold text-amber-400">Holiday Cheer & Gifts</h1>
+   
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto px-4">
+        <div data-aos="fade-up" style="font-family: TikTok Sans, sans-serif;" class="m-10  bg-gray-500 p-10 md:p-8 rounded-xl h-90 animate-bounce" >
+             <a class="text-5xl hover:bg-stone-700 rounded-full" href="#">🧣</a>
+            <h1 class="font-bold text-3xl">Cozy Winter Knits</h1>
+            <p class="text-lg">Hand-knitted scarves, warm wool socks, and soft blankets perfect for snowy December evenings by the fire.</p>
+        </div>
+
+        <div data-aos="fade-up" class="m-10 bg-gray-500 p-10 md:p-8 rounded-xl h-90 animate-bounce" >
+            <a class="text-5xl hover:bg-stone-700 rounded-full " href="#">🕯️</a>
+            <h1 class="font-bold text-3xl">Pine & Cinnamon Candles</h1>
+            <p class="text-lg">Fill any room with the comforting scents of fresh evergreen pine, sweet vanilla, and warm cinnamon spice.</p>
+        </div>
+
+
+        <div data-aos="fade-up" class="m-10 bg-gray-500 p-10 md:p-8 rounded-xl h-90 animate-bounce">
+            <a class="text-5xl hover:bg-stone-700 rounded-full" href="#">🍪</a>
+            <h1 class="font-bold text-3xl ">Homemade Treats</h1>
+            <p class="text-lg">Freshly baked gingerbread cookies, peppermint bark, and spiced hot cocoa jars tied with a festive red ribbon.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="Gingerbread">
+    <h1 data-aos="zoom-out-up" style="font-family: Kenia, sans-serif;" class="ml-210 mt-80 text-3xl  md:text-4xl font-bold text-amber-400">Cozy Gingerbreadcorner</h1>
+    <p data-aos="zoom-out-in" style="font-family: TikTok Sans, sans-serif;" class="text-2xl  md:text-3xl text-red-800 ml-180 mt-8 font-semibold ">Decorate our festive gingerbread cookie and explore a classic holiday recipe!</p>
+
+    
+     <img class="ml-190 h-130 mt-10 rounded-lg animate-pulse " src="https://dcassetcdn.com/design_img/2079983/593604/593604_11092965_2079983_fa496fee_image.jpg" alt="">
+     <div class="mt-20 ml-140">
+        <a target="_blank" class="m-30 bg-red-900 text-white p-3 rounded-xl" href="#">Red</a>
+     <a target="_blank" class="m-30 bg-blue-900 text-white p-3 rounded-xl" href="#">Blue</a>
+     <a target="_blank" class="m-30 bg-white text-black p-3 rounded-xl" href="#">White</a>
+     </div>
+     
+     <h1 data-aos="zoom-out-up" style="font-family: Kenia, sans-serif;" class="ml-210 mt-30 text-2xl font-semibold text-amber-400">Spiced Gingerbread Recipe</h1>
+    <div data-aos="flip-up" class="grid grid-cols-2 md:grid-cols-2 me-80 p-10   mt-20 bg-zinc-400 rounded-4xl m-10">
+        <div>
+            <a class="text-9xl" href="">🏚️</a>
+        </div>
+       <div  style="font-family: TikTok Sans, sans-serif;">
+        <h1 class="text-white text-3xl md:text-2xl font-semibold">North Pole Bakery Tip</h1>
+        <p class="text-white font-semibold">Chill your spiced dough for at least 1 hour before rolling so your gingerbread cookies hold crisp shapes in the oven!</p>
+       </div>
+      
+       
+        
+    </div>
+    
+    <div  style="font-family: Kenia, sans-serif;" >
+     <h3 data-aos="zoom-in-right" class="text-red-900 font-semibold text-3xl md:text-2xl mt-10  ml-110">Key Pantry Ingredients</h3>
+     </div>
+     <div data-aos="fade-down" style="font-family: TikTok Sans, sans-serif;" class=" grid grid-cols-1 md:grid-cols-2 items-center  gap-6 mt-10 ml-110 me-10 my-10 bg-gradient-to-b from-zinc-950 via-white-700 to-zinc-400 p-30 rounded-4xl  ">
+        <div class="bg-gray-500 rounded-4xl " >
+        <p class="text-white mt-20 m-10 animate-bounce">🌾 3 cups All-Purpose Flour</p>
+        </div>
+        <div class="bg-gray-500 rounded-4xl" >
+        <p class="text-white  mt-20 m-10 animate-bounce">🍯 ½ cup Dark Molasses</p>
+        </div>
+        <div class="bg-gray-500 rounded-4xl" >
+        <p class="text-white  mt-20 m-10 animate-bounce">🫚 2 tsp Ground Ginger</p>
+        </div>
+        <div class="bg-gray-500 rounded-4xl" >
+        <p class="text-white  mt-20 m-10 animate-bounce">🍂 1 tsp Ground Cinnamon</p>
+        </div>
+        <div class="bg-gray-500 rounded-4xl" >
+        <p class="text-white mt-20 m-10 animate-bounce">🧈 ¾ cup Softened Butter</p>
+        </div>
+        <div class="bg-gray-500 rounded-4xl" >
+        <p class="text-white  mt-20 m-10 animate-bounce">🤎 ¾ cup Brown Sugar</p>
+        </div>
+
+
+     </div>
+    
+     
+</section>
+
+
+<section id="Contact">
+    <div class="bg-red-900 rounded-xl h-100 w-120 items-center ml-160 mt-50 p-10  ">
+  
+  <h1 class="text-amber-400 font-bold text-3xl md:text-2xl  ml-25 mb-10">Christmas Wish Card</h1>
+  <div>
+    <label class="text-white font-semibold" for="Name">Your Name:</label>
+  <input class="bg-white rounded-xl ml-20 mb-10 focus:outline-none focus:ring-2 focus:ring-black-600 " type="text" name="" id="Name" placeholder="Enter Your Name">
+  </div>
+  <div>
+    <label class="text-white font-semibold" for="wish">Your Holiday Wish:</label>
+  <input class="bg-white rounded-xl ml-7 mb-10 focus:outline-none focus:ring-2 focus:ring-black-500 " type="text" name="" id="Wish" placeholder="Your holiday wish">
+  </div>
+  
+  <div >
+  
+  <button class="bg-black text-white rounded-4xl py-2 px-2  ml-30   font-semibold focus:outline-none focus:ring-2 focus:ring-purple-500 " >Post Wish🎁</button>
+   <div class=" mt-10 text-gray-500 border-t-2 ">
+    <label class="text-white font-bold" for="holidaywishes">Recent Holiday Wishes</label>
+   <div class="bg-orange-200 text-amber-700 rounded-xl">
+    
+   
+   <textarea style="width: 250px;;" rows="2" cols="4" name="" id="">Santa Claus: Merry Christmas to all and to all a happy new year Ahead!!</textarea>
+
+  </div>
+   </div>
+  
+  </div>
+</section>
+   <footer class="border-t-2 mt-5 text-amber-900">
+    <div class="text-gray-500 py-20 ml-150 ">
+        <a class="text-orange-800 font-semibold" href="">&copy;My Christmas webpage Made with ❤️ | Merry Christmas Dec2026  &reg; All Rights Reserved</a>
+    </div>
+   </footer> 
+</body>
+<script>
+  AOS.init();
+</script>
+</html>
